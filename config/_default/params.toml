@@ -1,7 +1,6 @@
 mainSections = ["posts"]
 rssFullContent = true
 favicon = "img/favicon.png"
-description = "中转站运维、家服折腾、AI 工具与副业复盘"
 
 [footer]
   since = 2026
