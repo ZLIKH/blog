@@ -2,12 +2,12 @@
 title: "关于"
 layout: "single"
 url: "/about/"
-summary: "关于梓铭和这个博客"
+summary: "关于梓欢心和这个博客"
 ShowReadingTime: false
 ShowBreadCrumbs: false
 ---
 
-我是郑梓铭，广东佛山。居家远程做技术兜底：AI API 中转站运维、家庭服务器、AI 工具折腾。
+我是梓欢心，广东佛山。居家远程做技术兜底：AI API 中转站运维、家庭服务器、AI 工具折腾。
 
 这个博客记三件事：
 
