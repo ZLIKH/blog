@@ -7,7 +7,7 @@ ShowReadingTime: false
 ShowBreadCrumbs: false
 ---
 
-我是梓欢心，广东佛山。居家远程做技术兜底：AI API 中转站运维、家庭服务器、AI 工具折腾。
+我是梓欢心。
 
 这个博客记三件事：
 
