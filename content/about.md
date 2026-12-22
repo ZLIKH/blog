@@ -17,4 +17,3 @@ ShowBreadCrumbs: false
 
 原则：先算成本、最小闭环、数字拿出处核实。不写没验证过的东西。
 
-GitHub：[ZLIKH](https://github.com/ZLIKH)
