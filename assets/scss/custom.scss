@@ -1,0 +1,18 @@
+/* 自定义样式：更克制的暗色卡片与字体 */
+:root {
+  --accent-color: #4f7cff;
+  --accent-color-darker: #3b63d9;
+  --accent-color-text: #fff;
+}
+
+:root[data-scheme="dark"] {
+  --body-background: #0f1115;
+  --card-background: #161a21;
+  --card-background-selected: #1d222b;
+  --card-text-color-main: #e8ecf1;
+  --card-text-color-secondary: #a7b0bd;
+  --card-text-color-tertiary: #8b94a3;
+  --accent-color: #7aa2ff;
+  --accent-color-darker: #5b86ee;
+  --accent-color-text: #0b0e12;
+}

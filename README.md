@@ -1,7 +1,7 @@
-# 梓铭的兜底笔记
+# 梓欢心
 
-Hugo + PaperMod 个人博客，部署在 Cloudflare Pages，域名 blog.qqi.us。
+Hugo + Stack 个人博客，域名 blog.zihuanxin.dpdns.org。
 
-写文章：在 `content/posts/` 新建 Markdown，push 到 main 自动构建上线。
+写文章：在 `content/posts/<slug>/index.md` 新建 Markdown，push 到 main；沙盒 `git pull && hugo --gc --minify --cleanDestinationDir` 后生效。
 
 本地预览：`hugo server --buildDrafts`
