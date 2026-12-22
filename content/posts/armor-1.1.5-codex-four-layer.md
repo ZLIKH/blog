@@ -164,5 +164,3 @@ powershell -NoProfile -ExecutionPolicy Bypass -File uninstall.ps1          # 卸
 ## 下载
 
 [armor-1.1.5.zip](/downloads/armor-1.1.5.zip)（513,916 字节，289 个文件，无二进制，脚本零外部依赖，SHA-256 `664658ea…d907f`）
-
-有问题加我，备注「armor」。
