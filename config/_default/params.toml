@@ -8,7 +8,6 @@ description = "中转站运维、家服折腾、AI 工具与副业复盘"
 
 [sidebar]
   avatar = "img/avatar.png"
-  subtitle = "中转站运维 · 家服折腾 · AI 工具与副业复盘"
 
 [article]
   headingAnchor = true
