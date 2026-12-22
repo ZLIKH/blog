@@ -2,7 +2,7 @@ disabled = false
 locale = "zh-cn"
 label = "简体中文"
 weight = 1
-title = "梓欢心的兜底笔记"
+title = "梓欢心"
 [params]
   displayName = "ZH"
   isoCode = "zh-cn"
@@ -12,7 +12,7 @@ title = "梓欢心的兜底笔记"
   [params.author]
     name = "梓欢心"
     image = "img/avatar.svg"
-    headline = "靠谱兜底 · AI API 中转站运维 / 家庭服务器 / AI 工具"
+    headline = "ZIHUANXIN · AI INFRASTRUCTURE & OPERATIONS"
     bio = "广东佛山。居家远程做技术兜底：AI API 中转站、家庭 AI 中枢、AI 工具折腾。卖的不是低价手艺，是出事有人兜。"
     links = [
       { github = "https://github.com/ZLIKH" },

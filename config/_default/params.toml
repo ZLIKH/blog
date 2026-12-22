@@ -4,8 +4,8 @@ autoSwitchAppearance = false
 enableSearch = true
 enableCodeCopy = true
 mainSections = ["posts"]
-defaultBackgroundImage = "img/hero.svg"
-defaultFeaturedImage = "img/hero.svg"
+defaultBackgroundImage = "img/hero.jpg"
+defaultFeaturedImage = "img/hero.jpg"
 [header]
   layout = "fixed-fill-blur"
 [footer]
@@ -16,7 +16,7 @@ defaultFeaturedImage = "img/hero.svg"
   showScrollToTop = true
 [homepage]
   layout = "hero"
-  homepageImage = "img/hero.svg"
+  homepageImage = "img/hero.jpg"
   showRecent = true
   showRecentItems = 6
   showMoreLink = true
